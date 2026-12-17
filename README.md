@@ -1,4 +1,4 @@
-# Task 4 – Automated CI/CD Pipeline with GitHub Actions
+ Automated CI/CD Pipeline with GitHub Actions
 
 ## Objective
 Automate code validation, unit testing, Docker image creation, and publishing to GitHub Container Registry (GHCR).
