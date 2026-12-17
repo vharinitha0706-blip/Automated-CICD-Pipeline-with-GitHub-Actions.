@@ -1,0 +1,3 @@
+Task 4 – Automated CI/CD Pipeline with GitHub Actions
+
+Implemented an automated workflow that runs ESLint and unit tests, builds a Docker image, and publishes it to GitHub Container Registry after a successful push to the main branch. GitHub Actions provides visible execution status and build logs.
